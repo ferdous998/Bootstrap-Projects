@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DoctorCare - My Project</title>
+    
+    <!-- Bootstrap er CSS link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Amader nijeder kichu design (CSS) -->
+    <style>
+      
+        .navbar-brand, .nav-link {
+            color: #ffffff !important; 
+            font-weight: 500;
+        }
+
+        /* Nav menu te mouse nile (hover) blue hobe */
+        .nav-link:hover {
+            color: #0d6efd !important; /* Bootstrap er blue color */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar shuru -->
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark shadow-sm">
+        <div class="container">
+            <!-- DoctorCare Logo/Text -->
+            <a class="navbar-brand" href="#">DoctorCare</a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainMenu">
+                <ul class="navbar-nav ms-auto"> 
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#doctor">Doctor Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact Form</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar shesh -->
+
+    <!-- Home Section -->
+    <div id="home" class="container mt-5 text-center">
+        <h1 class="text-primary">Welcome to DoctorCare</h1>
+        <p class="lead">Apnar shastho, amader daaitto. Amra asi apnar pashe.</p>
+    </div>
+
+    <!-- About Us Section -->
+    <div id="about" class="container mt-5">
+        <div class="row text-center justify-content-center">
+            <div class="col-md-8">
+                <h2 class="mb-3">About Us</h2>
+                <p>Amra ekta simple healthcare service provide kori. Amader main goal hocche patient der ke best doctor er sathe connect kora. Amader shob doctor ra onek experienced ebong jotnoshil.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Doctor Contact Section -->
+    <div id="doctor" class="container mt-5">
+        <h2 class="text-center mb-4">Doctor Contact Us</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="card text-center shadow">
+                    <div class="card-body">
+                        <!-- Doctor er nam r number -->
+                        <h4 class="card-title text-success">Dr. Ferdous Ahammed</h4>
+                        <p class="card-text text-muted">Medicine & General Physician</p>
+                        <hr>
+                        <p><strong>Chamber Time:</strong> Bikal 4ta theke rat 8ta</p>
+                        <p><strong>Serial Number:</strong> 01829906870</p>
+                        <!-- Call button -->
+                        <a href="tel:01829906870" class="btn btn-success px-4">Call Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Form Section -->
+    <div id="contact" class="container mt-5 mb-5">
+        <h2 class="text-center mb-4">Contact Form</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                
+                <!-- Patient er message dewar form -->
+                <form class="p-4 border rounded shadow-sm bg-light">
+                    <!-- Name er input -->
+                    <div class="mb-3">
+                        <label for="userName" class="form-label">Full Name</label>
+                        <input type="text" class="form-control" id="userName" placeholder="Enter Your Name">
+                    </div>
+                    
+                    <!-- Email er input -->
+                    <div class="mb-3">
+                        <label for="userEmail" class="form-label">Email Address</label>
+                        <input type="email" class="form-control" id="userEmail" placeholder="name@example.com">
+                    </div>
+                    
+                    <!-- Message lekhar jayga -->
+                    <div class="mb-3">
+                        <label for="userMessage" class="form-label">Your Message</label>
+                        <textarea class="form-control" id="userMessage" rows="4" placeholder="Kichu janar thakle ekhane likhun..."></textarea>
+                    </div>
+                    
+                    <!-- Form submit button -->
+                    <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                </form>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap er JS link -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
